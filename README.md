@@ -1,30 +1,44 @@
-# MEDERP Frontend Project
+# MEDERP — Web Client
 
-## About
+Angular web client for **MEDERP**, the enterprise resource planning (ERP) system developed for Medistanbul Hospital.
 
-This project is a Web frontend solution for the MEDERP enterprise resource planning (ERP) system. It is built using Angular and designed to provide an intuitive and responsive user interface for various business operations.
+> **Status:** Medistanbul Hospital has since closed and the system is no longer in use. The source code is not public; this repository documents the project.
+
+## My role
+
+I took part in planning and software design, and developed the application.
 
 ## Features
 
-- **Permission Management**: Interface for authorising ERP users.
-- **Customer Tracking**: User-friendly interface for tracking customers who have purchased services.
-- -**Customer Management**: Create, Read, Update, Delete UI and Customer Tracking.
-- **Service Management**: Create, Read, Update, Delete UI and Service Display
-- **Pricing Management**: Displaying the services provided to the ERP user with the necessary filters.
-- **Reporting Dashboard**: 
-  - Displaying when the service was purchased,
-  - Schedule for when the service will be provided,
-  - Timeline for customer arrival and departure,
-  - Details of customer arrival vehicles,
-  - Visualization of service pricing,
-  - Information on customers provided by employees,
-  - Data on customers sourced from different organizations,
-  - Historical service price comparison,
-  - Tracking forms used for advertising purposes and their sources.
+- **Permission management:** screens for managing ERP user access
+- **Customer management:** create, view, update and delete customers, and track customers who purchased services
+- **Service management:** create, view, update and delete services
+- **Pricing:** service prices for ERP users, with filters
+- **Reporting dashboard:**
+  - Purchase dates and the schedule for when each service will be provided
+  - Timeline of customer arrivals and departures, and how customers arrive
+  - Charts of service pricing
+  - Customers brought in by each employee
+  - Customers referred by partner organisations
+  - Comparison with service prices from previous years
+  - Advertising forms and where they came from
 
 ## Technologies
 
 - Angular
 - TypeScript
 - Angular Material
-- RESTful API Integration
+- REST API integration
+
+## Related
+
+- Backend API: [MEDERP Backend](https://github.com/Ogzhanakc/MEDERP_Backend_ReadMe)
+
+---
+
+<details>
+<summary>🇹🇷 Türkçe özet</summary>
+
+Medistanbul Hastanesi için geliştirilen ERP sistemi MEDERP'in Angular web arayüzü. Yetki yönetimi, müşteri ve hizmet yönetimi, fiyatlandırma ve raporlama ekranlarını içerir. Planlama ve yazılım tasarımında yer aldım, uygulamayı geliştirdim. Medistanbul Hastanesi kapandığı için sistem artık kullanılmıyor; kaynak kod paylaşılmıyor.
+
+</details>
